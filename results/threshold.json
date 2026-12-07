@@ -1,0 +1,20 @@
+{
+  "threshold": 0.219,
+  "method": "Youden J (max TPR - FPR) on the training split",
+  "train_auc": 0.7258,
+  "train_metrics": {
+    "threshold": 0.219,
+    "tp": 7397,
+    "tn": 12373,
+    "fp": 1274,
+    "fn": 8262,
+    "accuracy": 0.6746,
+    "precision": 0.8531,
+    "recall": 0.4724,
+    "specificity": 0.9066,
+    "f1": 0.6081
+  },
+  "threshold_for_95pct_recall": 0.366,
+  "median_ear_drowsy": 0.225,
+  "median_ear_non_drowsy": 0.2669
+}
